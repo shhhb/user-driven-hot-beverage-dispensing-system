@@ -20,8 +20,9 @@ Designed and developed an automated hot beverage mixing and dispensing system us
 
 ## Images
 
-(Add screenshots here)
+<img width="406" height="304" alt="image" src="https://github.com/user-attachments/assets/1cdb15a7-bd44-404e-8f46-49ef21ef0d1f" />
+
 
 ## Project Status
 
-Completed# user-driven-hot-beverage-dispensing-system
+Ongoing
